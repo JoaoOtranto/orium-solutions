@@ -2,8 +2,8 @@
 const API_URL = "https://SUA-API.up.railway.app";
 
 async function enviarContato() {
-  const nome     = document.getElementById("nome").value.trim();
-  const email    = document.getElementById("email").value.trim();
+  const nome = document.getElementById("nome").value.trim();
+  const email = document.getElementById("email").value.trim();
   const telefone = document.getElementById("telefone").value.trim();
   const mensagem = document.getElementById("mensagem").value.trim();
   const feedback = document.getElementById("feedback");
@@ -25,7 +25,9 @@ async function enviarContato() {
       feedback.style.color = "green";
       feedback.textContent = "✅ Mensagem enviada com sucesso!";
       // Limpa os campos
-      ["nome","email","telefone","mensagem"].forEach(id => document.getElementById(id).value = "");
+      ["nome", "email", "telefone", "mensagem"].forEach(
+        (id) => (document.getElementById(id).value = ""),
+      );
     } else {
       const err = await res.json();
       feedback.style.color = "red";
@@ -36,5 +38,3 @@ async function enviarContato() {
     feedback.textContent = "Erro de conexão com o servidor.";
   }
 }
-
-   DATABASE_URL = ()

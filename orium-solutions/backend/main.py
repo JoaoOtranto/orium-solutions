@@ -28,11 +28,3 @@ def criar_contato(contato: schemas.ContatoCreate, db: Session = Depends(get_db))
     db.commit()
     db.refresh(db_contato)
     return db_contato
-'''
-
----
-
-### 2.6 — `Procfile` — Instrução de start para o Railway
-'''
-
-web: uvicorn main:app --host 0.0.0.0 --port $PORT
