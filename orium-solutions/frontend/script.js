@@ -1,5 +1,5 @@
 // ⚠️ Troca pela URL do Railway depois do deploy
-const API_URL = "https://chic-comfort.railway.internal";
+const API_URL = "https://chic-comfort-production-4703.up.railway.app";
 
 async function enviarContato() {
   const nome = document.getElementById("nome").value.trim();
