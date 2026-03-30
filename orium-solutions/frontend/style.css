@@ -1,0 +1,40 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; color: #333; }
+
+/* NAVBAR */
+header { background: #1a1a2e; padding: 1rem 2rem; position: sticky; top: 0; z-index: 100; }
+nav { display: flex; justify-content: space-between; align-items: center; }
+.logo { color: #fff; font-size: 1.4rem; font-weight: bold; }
+nav ul { list-style: none; display: flex; gap: 2rem; }
+nav ul a { color: #ccc; text-decoration: none; transition: color .2s; }
+nav ul a:hover { color: #fff; }
+
+/* HERO */
+#apresentacao {
+  min-height: 80vh; background: linear-gradient(135deg, #1a1a2e, #16213e);
+  display: flex; align-items: center; justify-content: center; text-align: center;
+}
+.hero-content h1 { color: #fff; font-size: 3rem; margin-bottom: 1rem; }
+.hero-content p  { color: #aaa; font-size: 1.2rem; }
+
+/* SOBRE */
+#sobre { padding: 5rem 2rem; max-width: 800px; margin: 0 auto; text-align: center; }
+#sobre h2 { font-size: 2rem; margin-bottom: 1rem; }
+
+/* CONTATO */
+#contato { background: #f4f4f4; padding: 5rem 2rem; }
+.contato-wrapper { display: flex; gap: 3rem; max-width: 900px; margin: 0 auto; flex-wrap: wrap; }
+.contato-infos, .contato-form { flex: 1; min-width: 260px; }
+.contato-infos h2 { margin-bottom: 1rem; font-size: 1.8rem; }
+.contato-infos p  { margin-bottom: .6rem; }
+.contato-form input,
+.contato-form textarea { width: 100%; padding: .8rem; margin-bottom: 1rem; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem; }
+.contato-form button {
+  width: 100%; padding: .9rem; background: #1a1a2e; color: #fff;
+  border: none; border-radius: 6px; font-size: 1rem; cursor: pointer; transition: background .2s;
+}
+.contato-form button:hover { background: #16213e; }
+#feedback { margin-top: .8rem; font-size: .95rem; }
+
+/* FOOTER */
+footer { background: #1a1a2e; color: #aaa; text-align: center; padding: 1.5rem; }

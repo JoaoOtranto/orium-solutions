@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Minha Empresa</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav>
+      <span class="logo">Minha Empresa</span>
+      <ul>
+        <li><a href="#apresentacao">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- APRESENTAÇÃO -->
+  <section id="apresentacao">
+    <div class="hero-content">
+      <h1>Bem-vindo à Minha Empresa</h1>
+      <p>Uma solução moderna para o seu negócio.</p>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <h2>Sobre Nós</h2>
+    <p>Somos uma empresa dedicada a entregar qualidade e inovação em tudo que fazemos.</p>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato">
+    <div class="contato-wrapper">
+      <div class="contato-infos">
+        <h2>Fale Conosco</h2>
+        <p>📧 contato@minhaempresa.com</p>
+        <p>📞 (11) 99999-9999</p>
+        <p>📍 São Paulo, SP</p>
+      </div>
+      <div class="contato-form">
+        <input type="text"  id="nome"      placeholder="Seu nome"     />
+        <input type="email" id="email"     placeholder="Seu e-mail"   />
+        <input type="tel"   id="telefone"  placeholder="Seu telefone" />
+        <textarea           id="mensagem"  placeholder="Sua mensagem" rows="4"></textarea>
+        <button onclick="enviarContato()">Enviar</button>
+        <p id="feedback"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Minha Empresa. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
